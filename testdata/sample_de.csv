@@ -1,0 +1,8 @@
+Name;Land;Preis;Menge;Gesamt;Datum;Beschreibung;Steuersatz
+Widget A;DE;12,50;100;1250,00;2024-01-15;Standard Widget;19,00
+Widget B;US;8,99;250;2247,50;2024-02-20;Premium Widget;7,00
+Widget C;FR;45,00;50;2250,00;2024-03-10;Luxury Widget;20,00
+Widget D;DE;3,75;1000;3750,00;2024-04-05;Budget Widget;19,00
+Widget E;UK;22,10;75;1657,50;2024-05-12;Special Widget;20,00
+Gadget A;DE;1.234,56;10;12345,60;2024-06-01;Expensive Gadget;19,00
+Gadget B;AT;99,99;500;49995,00;2024-07-22;Popular Gadget;20,00
