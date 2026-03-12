@@ -15,12 +15,31 @@
 | **Depop** | Vintage/streetwear | Online (shipping) | In-app (Stripe) | Niche audience, high fees |
 | **Carousell** | General second-hand | Local + shipping | In-app | Mainly Asia-Pacific |
 
+### Additional Notable Apps
+
+| App | Focus | Local/Online | Payment | Key Weakness |
+|-----|-------|-------------|---------|-------------|
+| **Trueffl** (DE) | Live GPS matching at physical flea markets | In-person only | Cash | Companion tool only, not a full marketplace |
+| **eSelly** (DE) | "Digital flea market" with video calls | Online + video demos | In-app | Small user base |
+| **marktcom** (DE) | Flea market calendar + listings | Event listings | N/A | Directory, not a marketplace |
+| **Wallapop** (ES) | Local second-hand classifieds | Local meetup + shipping | In-app | Spain-focused |
+| **VarageSale** | Verified-identity virtual garage sales | Local | Arranged between users | Small scale |
+| **Mercari** | Peer-to-peer marketplace | Online + "Mercari Local" | PayPal, Apple Pay, cards | Mainly US/Japan |
+| **Poshmark** | Fashion resale with social commerce | Online (shipping) | In-app | Fashion only |
+
 ### The Gap: Nobody combines the REAL flea market experience with a modern app
 
 - **Vinted/Depop** = pure online shipping platforms (no local, no community)
 - **Kleinanzeigen/Craigslist** = classifieds (no flea market flair, no community)
 - **Karrot** = closest to the vision (hyperlocal, community) but no online payment, no shipping option, Korea/Canada focused
+- **Trueffl** = closest to "real flea market" but only a companion tool at existing markets — not a full marketplace or event organizer
 - **None** of them create the actual flea market atmosphere or encourage real human interaction
+
+### Market Size
+
+The flea market app market was valued at **USD 1.65B in 2024** and is projected to reach **USD 2.28B by 2033** (17.7% CAGR). Growing fast.
+
+**Notable signal:** In June 2025, Etsy acquired **TreasureLoop**, a local flea market app — indicating big players see opportunity in this space.
 
 ---
 
@@ -132,15 +151,32 @@ The app brings back the **authentic flea market experience** — the browsing, t
 
 ---
 
+## 8. Closest Competitor Deep-Dive: Trueffl
+
+**Trueffl** (trueffl-flohmarkt.de) is worth watching — it's a German app specifically for physical flea markets:
+- Buyers submit GPS-based search requests (active for 60 min) while at a flea market
+- Sellers respond, and GPS shows the seller's stall location
+- Free for buyers, 1.49 EUR per market day for sellers
+
+**Why it's NOT the same as our concept:** Trueffl is a companion tool for existing flea markets. It doesn't organize events, doesn't have online selling/shipping, no payment system, no community features. It's a nice tool but not a marketplace.
+
+---
+
 ## Sources
 
 - [Vinted Reviews on Trustpilot](https://www.trustpilot.com/review/vinted.com)
 - [Vinted DE Reviews](https://www.trustpilot.com/review/vinted.de)
+- [Vinted UK Reviews on PissedConsumer](https://vinted-uk.pissedconsumer.com/reviews/RT-P.html)
 - [Karrot — Harvard Digital Innovation](https://d3.harvard.edu/platform-digit/submission/a-closer-look-at-south-koreas-beloved-neighborhood-market-platform/)
 - [Karrot hits 1M Canadian users — BetaKit](https://betakit.com/south-koreas-neighbourhood-buy-and-sell-app-karrot-hits-one-million-canadian-users-builds-toronto-engineering-hub/)
 - [Flea Market Insiders — Best Apps](https://www.fleamarketinsiders.com/best-apps-second-hand-trade-us/)
 - [MoneyPantry — Apps to Sell Locally](https://moneypantry.com/apps-to-sell-stuff-locally/)
 - [PayPal for Platforms](https://www.paypal.com/us/business/platform-payment-solution)
 - [Depop vs Vinted Comparison](https://nifty.ai/post/depop-vs-vinted)
+- [Trueffl Flohmarkt-Live-App](https://www.trueffl-flohmarkt.de/)
+- [eSelly Digital Flea Market](https://www.eselly.app/)
+- [marktcom on Google Play](https://play.google.com/store/apps/details?id=de.marktcom.app)
+- [Flea Market App Market Report — Business Research Insights](https://www.businessresearchinsights.com/market-reports/flea-market-app-market-119835)
+- [Kleinanzeigen Guide](https://dicloak.com/blog-detail/kleinanzeigen-your-easy-guide-to-local-buying-and-selling)
 - [Karrot on Google Play](https://play.google.com/store/apps/details?id=com.towneers.www&hl=en_US)
 - [OfferUp on Google Play](https://play.google.com/store/apps/details?id=com.offerup&hl=en_US)
