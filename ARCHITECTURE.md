@@ -96,6 +96,22 @@
 - Filters (category, price, distance, sell mode)
 - Indexer subscribes to listing events via NATS
 
+### 8. Gallery Service (Artists)
+- Artist profiles with portfolio/gallery view
+- Full-screen image browsing (not grid thumbnails)
+- Exhibition events (open studio, art market)
+- Categories: paintings, prints, sculpture, handmade crafts
+- Extends Listing Service (art is a listing with gallery metadata)
+
+### 9. Live Video Service
+- Livestream selling (seller shows items in real-time, viewers buy)
+- WebRTC or HLS-based streaming
+- Live chat overlay during stream
+- "Claim" button — instant purchase during stream
+- Stream recording + replay with buy option
+- Schedule upcoming streams (integrated with Event Service)
+- Tech: MediaSoup/Pion (Go WebRTC) or LiveKit for managed infra
+
 ---
 
 ## Hexagonal Architecture (per service)
@@ -266,11 +282,19 @@ That's 4 services + NATS + Postgres. Lean start.
 - **Payment Service** — PayPal integration, in-app wallet, escrow
 - **Notification Service** — push notifications via FCM/APNs
 
-### Phase 3: Community & Discovery
+### Phase 3: Community, Discovery & Artist Gallery
 - **Community Board** — neighborhood discussions, "looking for" posts
 - **Stöber-Modus** — swipe-based serendipitous browsing
 - **Seller personality profiles** — bio, neighborhood, interests
 - **Local business presence** — vintage shops, repair cafes
+- **Artist Gallery ("Galerie")** — artists showcase and sell locally, exhibition events
+
+### Phase 3.5: Live Video Selling
+- **Livestream selling** — Geddit-style live commerce
+- WebRTC/LiveKit streaming with live chat overlay
+- "Claim" button for instant purchase during streams
+- Stream replay with buy option
+- Schedule streams via Event Service
 
 ### Phase 4: Live Flea Market Mode (GPS)
 - **Inspired by Trueffl**: Real-time GPS features for use AT physical flea markets

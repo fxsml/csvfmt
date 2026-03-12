@@ -93,7 +93,23 @@ The app brings back the **authentic flea market experience** — the browsing, t
 - **In-app wallet** — For convenience
 - **Digital Credit Card** (Feature 389 😄): Generate a virtual prepaid card loaded with your selling balance. Use it anywhere — online or tap-to-pay. This turns selling revenue into immediately spendable money without waiting for bank transfers
 
-#### E) Trust & Safety (Where Vinted Fails)
+#### E) Artist Gallery — "Local Galerie"
+- **Artists can showcase and sell** — paintings, prints, sculptures, handmade crafts
+- **Gallery-style listing view** — Full-screen image browsing, not just thumbnails in a grid
+- **Local exhibitions** — Artists can create gallery events (open studio, art market, exhibition)
+- **Commission-free for small artists** — Only charge above a revenue threshold
+- **This expands the market** — Not just second-hand goods. Art, handmade, crafts = higher average prices + passionate community
+- **Natural fit with the flea market vibe** — Art and craft stalls are a staple at every Flohmarkt
+
+#### F) Live Video Selling — "Geddit-Style"
+- **Livestream selling** — Seller goes live, shows items in real-time, viewers buy instantly
+- **Inspired by Geddit (Cologne)** and the TikTok Shop model
+- **Perfect for**: vintage clothing (try it on!), art (show the details), collectibles (prove authenticity), furniture (show condition)
+- **Chat during stream** — Viewers ask questions, haggle live, claim items
+- **Replay + buy** — Missed the stream? Watch the recording, still buy
+- **Massive engagement driver** — Live commerce is huge in Asia, just starting in Europe. First-mover advantage in the second-hand space
+
+#### G) Trust & Safety (Where Vinted Fails)
 - **Real human support** — Not just bots
 - **Verified locals** — GPS + ID verification for local sellers
 - **Meetup safety spots** — Suggested public meetup locations (cafes, police stations)
@@ -219,6 +235,51 @@ That's tight for one person. **You need ~100k users or higher conversion to live
 - Free for buyers, 1.49 EUR per market day for sellers
 
 **Why it's NOT the same as our concept:** Trueffl is a companion tool for existing flea markets. It doesn't organize events, doesn't have online selling/shipping, no payment system, no community features. It's a nice tool but not a marketplace.
+
+---
+
+## 9. Open Source Strategy — "Give Back, But Eat Too"
+
+### The Idea
+Open-source the **building blocks and templates**, keep the **full platform proprietary**. If someone makes money with the code, they pay.
+
+### What's Open Source (MIT or Apache 2.0)
+- **Go hex-arch scaffolding** — project template, ports/adapters boilerplate
+- **NATS event bus helpers** — Go library for typed event publishing/subscribing
+- **Generic CRUD service template** — domain/adapters/cmd structure
+- **Common middleware** — auth, logging, rate limiting, geo helpers
+- **API gateway template** — Chi router setup with standard middleware
+
+### What's Source-Available (BSL — Business Source License)
+- **The full platform** — all services wired together, the actual marketplace
+- **Live video selling engine**
+- **Payment integrations**
+- **Search/recommendation engine**
+- **Artist gallery features**
+
+### License: BSL (Business Source License)
+Best fit after evaluating BSL, SSPL, Commons Clause, Fair Source, and PolyForm:
+
+- **Free for**: personal use, community groups, non-commercial neighborhood marketplaces
+- **Paid for**: any commercial use (if you make money with it, you license it)
+- **Change Date**: Code converts to Apache 2.0 after 3 years — builds trust, signals good faith
+- **Battle-tested**: Used by MariaDB, HashiCorp (Terraform), CockroachDB, Sentry
+
+### Why This Works
+1. **Open-source templates attract Go developers** → community, contributors, hiring pipeline
+2. **BSL platform prevents clones** from immediately competing without paying
+3. **3-year Change Date** means the code eventually becomes fully open — good karma
+4. **Dual benefit**: Neighborhood groups can run a local marketplace for free. Commercial operators pay. Everyone wins
+
+### Revenue from Licensing
+| Customer type | License | Price |
+|--------------|---------|-------|
+| Community/non-profit | Free (BSL non-commercial) | 0 EUR |
+| Small commercial (<100k EUR/year revenue) | Starter license | 99 EUR/month |
+| Mid-size commercial | Business license | 499 EUR/month |
+| Enterprise / white-label | Custom | Negotiated |
+
+This becomes an additional revenue stream on top of the marketplace fees.
 
 ---
 
