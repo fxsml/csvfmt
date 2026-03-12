@@ -121,14 +121,74 @@ The app brings back the **authentic flea market experience** — the browsing, t
 
 ---
 
-## 5. Revenue Model Ideas
+## 5. Revenue Model — "Can I Live Off This?"
 
-1. **Optional promoted listings** (keep basic listings free)
-2. **Digital credit card fees** (small % on card transactions)
-3. **Flea market event organization fees** (for larger events)
-4. **Hyperlocal advertising** (like Karrot — neighborhood-relevant ads)
-5. **Premium seller tools** (analytics, bulk listing, cross-posting)
-6. **Shipping label commission** (small margin on shipping)
+### The Honest Math
+
+To pay yourself a salary (say 4,000 EUR/month net in Germany = ~6,000 EUR gross including taxes/insurance), you need roughly **72,000 EUR/year** in revenue just for one person. With server costs, that's more like **85-100k EUR/year** minimum.
+
+### Revenue Streams (ranked by realism)
+
+#### Tier 1: Day-one revenue (MVP)
+| Stream | How it works | Revenue potential | When |
+|--------|-------------|-------------------|------|
+| **Buyer protection fee** | 5% + 0.70 EUR per shipped transaction (like Vinted) | High — scales with volume | From launch |
+| **Shipping label commission** | Negotiate bulk rates with DHL/Hermes, mark up 5-10% | Medium — per shipment | From launch |
+| **Promoted listings ("Boost")** | Pay 0.99-2.99 EUR to appear higher in search | Medium — low friction | From launch |
+
+#### Tier 2: Growth phase
+| Stream | How it works | Revenue potential | When |
+|--------|-------------|-------------------|------|
+| **Premium subscription** | 4.99 EUR/month: analytics, bulk tools, priority support, no ads | Medium — recurring! | 6+ months |
+| **Event organizer fees** | 9.99-29.99 EUR to create/promote a flea market event | Medium | Phase 2 |
+| **Hyperlocal ads** | Local businesses (vintage shops, cafes) pay to appear in neighborhood feed | Medium — Karrot makes ~70% revenue from this | 12+ months |
+
+#### Tier 3: Scale phase
+| Stream | How it works | Revenue potential | When |
+|--------|-------------|-------------------|------|
+| **Digital prepaid card** | Interchange fee (~0.5-1.5%) on every card transaction | High at scale | Phase 5 |
+| **Payment processing** | Small cut on in-app payments (PayPal/Stripe pass-through margin) | Medium | Phase 2 |
+| **B2B marketplace** | Vintage shops / professional resellers pay for shop presence | High — recurring | 18+ months |
+
+### Break-even Scenario
+
+```
+Assumptions (conservative, month 12):
+- 50,000 active users (realistic for a German city launch)
+- 10% list something = 5,000 listings/month
+- 20% of listings sell = 1,000 transactions/month
+- Average item price: 25 EUR
+
+Revenue/month:
+  Buyer protection (5% + 0.70):    1,000 × (1.25 + 0.70) = 1,950 EUR
+  Shipping commission (10% of 4.99): 600 shipped × 0.50 = 300 EUR
+  Promoted listings:                500 boosts × 1.49 =    745 EUR
+  Premium subs:                     200 × 4.99 =           998 EUR
+                                                    ─────────────
+  Total:                                             ~3,993 EUR/month
+```
+
+That's tight for one person. **You need ~100k users or higher conversion to live off it.** But that's month 12 — Vinted had similar early numbers.
+
+### The Real Play
+
+1. **Start free, build community** — Don't charge too early, kill growth
+2. **Buyer protection fee is your bread and butter** — It's accepted (Vinted charges it), scales automatically
+3. **Promoted listings are pure profit** — Nearly zero cost to you
+4. **Subscriptions = recurring revenue** — The holy grail for stability
+5. **Hyperlocal ads are the Karrot model** — Karrot hit profitability mainly through local business ads. This works especially well with the neighborhood focus
+
+### Realistic Timeline to Salary
+
+| Phase | Timeline | Monthly revenue | Can you live off it? |
+|-------|----------|----------------|---------------------|
+| Build + launch | 0-6 months | 0 EUR | No — need savings or side job |
+| Early traction | 6-12 months | 500-2,000 EUR | No — ramen money |
+| Growing | 12-18 months | 2,000-5,000 EUR | Barely — tight |
+| Established | 18-24 months | 5,000-10,000 EUR | Yes — modest salary |
+| Scaling | 24+ months | 10,000+ EUR | Yes — comfortable |
+
+**Key insight**: You probably need 12-18 months of runway (savings, freelancing, or part-time work) before the app pays a salary. This is normal for marketplace startups — the chicken-and-egg problem (need sellers AND buyers) means slow starts.
 
 ---
 
@@ -137,7 +197,7 @@ The app brings back the **authentic flea market experience** — the browsing, t
 - **Primary**: Germany / DACH region (strong Flohmarkt culture!)
 - **Secondary**: EU expansion (Netherlands, France, Nordics)
 - **Demographics**: 18-45, sustainability-minded, community-oriented, "real experience" seekers
-- **Positioning**: Not another Vinted clone — this is the app for people who LOVE flea markets and want that experience both online and IRL
+- **Positioning**: A full second-hand marketplace with the soul of a flea market. Not limited to flea markets — you can ship, do local pickup, OR attend events. The flea market vibe (community, browsing, haggling, neighborhood) is the DNA, not the boundary
 
 ---
 
