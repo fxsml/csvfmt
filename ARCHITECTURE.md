@@ -256,3 +256,32 @@ type Event struct {
 6. Skip events for MVP — add after core works
 
 That's 4 services + NATS + Postgres. Lean start.
+
+---
+
+## Post-MVP Roadmap
+
+### Phase 2: Events & Payment
+- **Event Service** — create/join flea market events, stall booking
+- **Payment Service** — PayPal integration, in-app wallet, escrow
+- **Notification Service** — push notifications via FCM/APNs
+
+### Phase 3: Community & Discovery
+- **Community Board** — neighborhood discussions, "looking for" posts
+- **Stöber-Modus** — swipe-based serendipitous browsing
+- **Seller personality profiles** — bio, neighborhood, interests
+- **Local business presence** — vintage shops, repair cafes
+
+### Phase 4: Live Flea Market Mode (GPS)
+- **Inspired by Trueffl**: Real-time GPS features for use AT physical flea markets
+- Buyers broadcast "looking for X" requests (geo-fenced, time-limited)
+- Sellers at the market respond, GPS shows their stall location on a map
+- Live stall map overlay — see all participating sellers at the market
+- Check-in system for event participants
+- Works as an enhancement to our Event Service (not a standalone tool like Trueffl)
+- **Key differentiator vs Trueffl**: integrated into a full marketplace with payment, chat, profiles — not just a companion tool
+
+### Phase 5: Financial Features
+- **Digital prepaid card** — spend selling balance anywhere via tap-to-pay
+- **Escrow for meetups** — secure payment even for in-person deals
+- **Split payments** — buy from multiple sellers at one event
