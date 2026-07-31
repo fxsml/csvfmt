@@ -45,7 +45,7 @@ func DetectFormat(path string) (*DetectResult, error) {
 			DecimalSeparator: decimalSep,
 		},
 		Headers:        headers,
-		NumericColumns: numericCols,
+		DecimalColumns: numericCols,
 		Records:        records,
 		TotalRows:      len(records),
 	}, nil
@@ -146,8 +146,6 @@ func classifyColumns(records [][]string, delimiter rune) (numericCols []int, dec
 		deRatio := float64(deMatches) / float64(nonEmpty)
 
 		if enRatio > 0.8 || deRatio > 0.8 {
-			// Only mark as numeric if there's actually a decimal separator in play,
-			// or if the values are clearly numbers (integers match both patterns).
 			numericCols = append(numericCols, col)
 			totalEN += enMatches
 			totalDE += deMatches
@@ -169,7 +167,19 @@ func classifyColumns(records [][]string, delimiter rune) (numericCols []int, dec
 		}
 	}
 
-	return numericCols, decimalSep
+	// Keep only columns that actually contain the decimal separator.
+	// Pure integer columns have nothing to convert.
+	filtered := make([]int, 0, len(numericCols))
+	for _, col := range numericCols {
+		for _, row := range dataRows {
+			if col < len(row) && strings.ContainsRune(strings.TrimSpace(row[col]), decimalSep) {
+				filtered = append(filtered, col)
+				break
+			}
+		}
+	}
+
+	return filtered, decimalSep
 }
 
 func avg(values []float64) float64 {

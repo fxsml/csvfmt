@@ -92,7 +92,9 @@ func TestClassifyColumns_NumericDetection(t *testing.T) {
 		t.Errorf("decimal: got %q, want '.'", string(decSep))
 	}
 
-	// Price (1) and Qty (2) should be numeric. Code (3) should not.
+	// Price (1) has decimals — should be included.
+	// Qty (2) is integers only — should be excluded (nothing to convert).
+	// Code (3) is not numeric — should be excluded.
 	hasCol := func(cols []int, col int) bool {
 		for _, c := range cols {
 			if c == col {
@@ -103,12 +105,12 @@ func TestClassifyColumns_NumericDetection(t *testing.T) {
 	}
 
 	if !hasCol(numCols, 1) {
-		t.Errorf("column 1 (Price) should be numeric, got: %v", numCols)
+		t.Errorf("column 1 (Price) should be included, got: %v", numCols)
 	}
-	if !hasCol(numCols, 2) {
-		t.Errorf("column 2 (Qty) should be numeric, got: %v", numCols)
+	if hasCol(numCols, 2) {
+		t.Errorf("column 2 (Qty) should NOT be included (integers only), got: %v", numCols)
 	}
 	if hasCol(numCols, 3) {
-		t.Errorf("column 3 (Code) should NOT be numeric, got: %v", numCols)
+		t.Errorf("column 3 (Code) should NOT be included, got: %v", numCols)
 	}
 }

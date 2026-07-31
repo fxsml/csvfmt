@@ -10,7 +10,7 @@ type FormatConfig struct {
 type DetectResult struct {
 	Format         FormatConfig
 	Headers        []string   // column names from first row
-	NumericColumns []int      // indices of columns that look numeric
+	DecimalColumns []int      // indices of columns with actual decimal values to convert
 	Records        [][]string // all records including header
 	TotalRows      int        // total rows including header
 }
